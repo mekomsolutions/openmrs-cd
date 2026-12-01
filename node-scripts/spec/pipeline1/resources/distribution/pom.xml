@@ -45,7 +45,7 @@
     <!-- In dev -->
 
     <!-- Bahmni modules -->
-    <bahmnicoreVersion>0.90.1</bahmnicoreVersion>
+    <bahmnicoreVersion>0.93.1</bahmnicoreVersion>
     <bahmniieomodVersion>0.90-SNAPSHOT</bahmniieomodVersion>
     <rulesengineVersion>0.90-SNAPSHOT</rulesengineVersion>
     <idgenwebservicesVersion>1.2-SNAPSHOT</idgenwebservicesVersion>
